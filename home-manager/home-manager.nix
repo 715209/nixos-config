@@ -4,6 +4,7 @@
 let
   unstablePkgs = import inputs.nixpkgs-unstable {
     system = pkgs.stdenv.hostPlatform.system;
+    config.allowUnfree = true;
   };
 in {
   home = {
@@ -29,6 +30,8 @@ in {
     tigervnc
     google-chrome
     sonobus
+
+    unstablePkgs.rustdesk
   ];
 
   imports = [

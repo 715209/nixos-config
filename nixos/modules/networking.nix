@@ -5,7 +5,7 @@
   networking.networkmanager.enable = true;
   systemd.services.NetworkManager-wait-online.enable = false;
 
-  # hardware.enableRedistributableFirmware = true;
+  hardware.enableRedistributableFirmware = true;
   
   networking.nameservers = [ "1.1.1.1" "1.0.0.1" ];
 
